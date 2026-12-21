@@ -15,11 +15,17 @@ body {
 }
 
 a {
-    text-underline-offset: 6px;
+    text-underline-offset: 2px;
+    text-underline-position: under;
+    text-decoration-thickness: 1%;
 }
 
 a:hover {
-    text-underline-offset: 8px;
+    text-underline-offset: 5px;
+}
+
+a:active {
+    text-decoration-style: wavy;
 }
 
 p {
@@ -393,7 +399,6 @@ header.darkened, body.darkened {
 }
 
 header.darkened {
-    background: #1a1a1a;
     box-shadow: 0 2px 2px #262626
 }
 
@@ -430,7 +435,7 @@ body.darkened .gallery {
     }
 
     header h1 {
-        margin: 8px 8px 20px;
+        margin: 8px 8px 25px;
     }
 
     p, header nav, .thumbnail-gallery,
